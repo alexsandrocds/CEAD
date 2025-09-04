@@ -1,0 +1,10 @@
+Flask
+Flask-SQLAlchemy
+Flask-CORS
+Flask-Login
+Werkzeug
+pandas
+openpyxl
+gunicorn # Recommended for production servers
+psycopg2-binary # PostgreSQL adapter
+
